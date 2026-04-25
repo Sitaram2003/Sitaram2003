@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m a AI Data Engineer with experience in building scalable production ready pipelines<br>👯 I’m looking to help startups with build their first data infrastructure<br>🤝 I’m looking for help with<br>💬 Ask me about Data Infrastructure<br>⚡ Fun fact is that I'm a learner just like you.
+🔭 I’m a AI Data Engineer with experience in building scalable production ready pipelines<br>👯 I’m looking to help startups with build their first data infrastructure<br>💬 Ask me about Data Infrastructure<br>⚡ Fun fact is that I'm a learner just like you.
 
 
 ## 🌐 Socials:
